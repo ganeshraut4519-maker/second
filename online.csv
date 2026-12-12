@@ -1,0 +1,4 @@
+PAN,Customer_Name,Transaction_ID,Amount,Date
+ABCDE1234F,Rahul Sharma,ON101,5000,2026-11-20
+ABCDE1234F,Rahul Sharma,ON102,7500,2026-11-21
+ABCDE1234F,Rahul Sharma,ON103,3000,2026-11-22
