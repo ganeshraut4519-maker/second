@@ -1,4 +1,5 @@
 a=['ganesh','kiran']
+b=['anjali','priya']
 count=0
 new={}
 max=0
