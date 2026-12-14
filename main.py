@@ -7,3 +7,4 @@ conn = pyodbc.connect(
 )
 
 print('Connected to database...')
+print('connect')
