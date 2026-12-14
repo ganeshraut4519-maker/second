@@ -6,5 +6,11 @@ conn = pyodbc.connect(
     'Trusted_Connection=yes;'
 )
 
-print('Connected to database...')
-print('connect')
+print('connect to database...')
+cursor = conn.cursor()
+cursor.execute('select * from cust')
+data = cursor.fetchall()
+for row in data:
+    print(row)
+cursor.close()
+conn.close()
